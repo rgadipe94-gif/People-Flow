@@ -1,0 +1,8 @@
+android/
+ios/
+lib/
+assets/
+test/
+pubspec.yaml
+pubspec.lock
+README.md
